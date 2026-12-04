@@ -291,10 +291,10 @@
     "description": "A document tree management plugin for Orca Note with notebook and folder hierarchy organization.",
     "category": "Note Management",
     "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 3h18v18H3z\"/><path d=\"M7 7h10M7 11h10M7 15h6\"/><path d=\"M12 3v18\"/></svg>",
-    "version": "1.0.1",
-    "updated": "2026-10-15T08:46:53Z",
+    "version": "1.0.2",
+    "updated": "2026-12-04T10:17:10Z",
     "home": "https://github.com/SaXz2/orca-folder-plugin",
-    "zip": "https://github.com/SaXz2/orca-folder-plugin/releases/download/v1.0.1/orca-folder-plugin.zip",
+    "zip": "https://github.com/SaXz2/orca-folder-plugin/releases/download/v1.0.2/orca-folder-plugin.zip",
     "translations": {
       "zh": {
         "name": "文档树",
