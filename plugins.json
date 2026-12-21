@@ -457,6 +457,25 @@
   },
   {
     "author": "sethyuan",
+    "id": "block-notes",
+    "name": "Block Notes",
+    "description": "An Orca Note plugin that lets you add notes to selected text in blocks.",
+    "category": "Editing",
+    "icon_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\"><rect x=\"4\" y=\"4\" width=\"56\" height=\"56\" rx=\"12\" fill=\"#d9a400\"/><path d=\"M18 20h28a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H33l-8 9v-9h-7a4 4 0 0 1-4-4V24a4 4 0 0 1 4-4z\" fill=\"#ffffff\"/><path d=\"M22 29h20M22 36h12\" fill=\"none\" stroke=\"#d9a400\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>",
+    "version": "0.1.0",
+    "updated": "2026-12-21T08:21:00Z",
+    "home": "https://github.com/sethyuan/orca-plugin-block-notes",
+    "zip": "https://github.com/sethyuan/orca-plugin-block-notes/releases/download/v0.1.0/block-notes-v0.1.0.zip",
+    "translations": {
+      "zh": {
+        "name": "块备注",
+        "description": "为虎鲸笔记块内选中的文字添加备注的插件，鼠标悬停即可查看备注内容。",
+        "category": "编辑工具"
+      }
+    }
+  },
+  {
+    "author": "sethyuan",
     "id": "clean-editor",
     "name": "Clean Editor",
     "description": "An Orca Note plugin that hides query controls to make the interface cleaner.",
